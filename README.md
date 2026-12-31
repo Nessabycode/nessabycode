@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.png">
-  <img src="assets/banner-claro.png" alt="Nessabycode: pedagoga aprendendo programação" width="100%">
-</picture>
+
 
 # Olá 👋, eu sou a Vanessa
 
@@ -16,10 +13,10 @@ Aprendo praticando, um passo de cada vez, e registro aqui o que vou descobrindo.
 
 ## 💜 Onde me encontrar
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://SEU-USUARIO.github.io/portfolio/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://nessabycode.github.io/portfolio/)
 [![E-mail](https://img.shields.io/badge/E--mail-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nessabycode@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-20202A?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/SEU-USUARIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge)](https://www.linkedin.com/in/SEU-PERFIL)
+[![GitHub](https://img.shields.io/badge/GitHub-20202A?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/nessabycode)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge)](https://www.linkedin.com/in/nessacoliveira)
 
 ---
 
