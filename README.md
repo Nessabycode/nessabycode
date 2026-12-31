@@ -52,7 +52,9 @@ Aprendo praticando, um passo de cada vez, e registro aqui o que vou descobrindo.
 
 ## 📊 GitHub Stats
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nessabycode&show_icons=true&bg_color=20202A&title_color=A78BFA&icon_color=7C3AED&text_color=FAFAFC&border_color=A78BFA" alt="Estatísticas do GitHub">
+<div align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Nessabycode&show_icons=true&bg_color=20202A&title_color=A78BFA&icon_color=7C3AED&text_color=FAFAFC&border_color=A78BFA&include_all_commits=true" alt="Estatísticas do GitHub" />
+</div>
 
 ---
 
