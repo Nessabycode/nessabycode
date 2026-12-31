@@ -13,7 +13,7 @@ Aprendo praticando, um passo de cada vez, e registro aqui o que vou descobrindo.
 
 ## 💜 Onde me encontrar
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://nessabycode.github.io/portfolio/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://nessabycode.github.io/meu-portfolio/)
 [![E-mail](https://img.shields.io/badge/E--mail-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nessabycode@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-20202A?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/nessabycode)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge)](https://www.linkedin.com/in/nessacoliveira)
@@ -52,7 +52,7 @@ Aprendo praticando, um passo de cada vez, e registro aqui o que vou descobrindo.
 
 ## 📊 GitHub Stats
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&bg_color=20202A&title_color=A78BFA&icon_color=7C3AED&text_color=FAFAFC&border_color=A78BFA" alt="Estatísticas do GitHub">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nessabycode&show_icons=true&bg_color=20202A&title_color=A78BFA&icon_color=7C3AED&text_color=FAFAFC&border_color=A78BFA" alt="Estatísticas do GitHub">
 
 ---
 
